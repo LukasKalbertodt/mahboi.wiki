@@ -9,6 +9,7 @@
 
 - [Complete reference explanation of everything GB (inclusive GBC)](http://bgb.bircd.org/pandocs.htm) (also as [wiki version](http://gbdev.gg8.se/wiki/articles/Pan_Docs))
 - [OP code cheat sheet](http://pastraiser.com/cpu/gameboy/gameboy_opcodes.html)
+- [Explanation of the half carry flag](https://robdor.com/2016/08/10/gameboy-emulator-half-carry-flag/)
 - [Information about the BIOS](http://gbdev.gg8.se/wiki/articles/Gameboy_Bootstrap_ROM)
     - [Link to the GB bios](http://www.neviksti.com/DMG/)
     - [Post describing the CGB boot extraction (incl. download)](https://web.archive.org/web/20091001114207/http://www.fpgb.org:80/?page_id=17)
