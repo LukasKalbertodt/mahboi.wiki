@@ -6,7 +6,8 @@ First, we need some trait to abstract over the peripherals of the Game Boy. This
 ```rust
 // Alternative names: `Io`, `Env`, `Environment`, ...
 trait Peripherals {
-    /// Set's a pixels value on the display. This is used by the PPU whenever /// a pixel is emitted.
+    /// Set's a pixels value on the display. This is used by the PPU whenever 
+    /// a pixel is emitted.
     fn set_pixel(&mut self, pos: PixelPos, color: Color);
 
     // ... there are obviously many methods missing here. But we can add 
