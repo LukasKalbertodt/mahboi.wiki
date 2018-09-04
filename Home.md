@@ -13,6 +13,7 @@
 - [Information about the BIOS](http://gbdev.gg8.se/wiki/articles/Gameboy_Bootstrap_ROM)
     - [Link to the GB bios](http://www.neviksti.com/DMG/)
     - [Post describing the CGB boot extraction (incl. download)](https://web.archive.org/web/20091001114207/http://www.fpgb.org:80/?page_id=17)
+- [Gameboy Sound Hardware](http://gbdev.gg8.se/wiki/articles/Gameboy_sound_hardware)
 - [A super extensive list of everything useful for GB development](https://github.com/avivace/awesome-gbdev)
 
 #### Talks/Videos:
